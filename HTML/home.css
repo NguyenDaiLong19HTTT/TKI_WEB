@@ -1,0 +1,146 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: white;
+}
+
+.container {
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0 auto;
+    width: 960px;
+    border: 1px solid black;
+}
+
+.menu {
+    display: flex;
+    padding: 10px;
+}
+
+.nav {
+    display: flex;
+}
+
+.nav li {
+    font-size: large;
+    list-style: none;
+    padding: 10px;
+    margin-right: 20px;
+    color: black;
+}
+
+.nav li a {
+    text-decoration: none;
+    color: black;
+}
+
+.nav li a:hover {
+    color: #0463fb;
+}
+
+.menu span {
+    margin-top: 2px;
+}
+
+.header img {
+    width: 100%;
+}
+
+.main {
+    display: flex;
+}
+
+.section {
+    background-color: #eef5ff;
+    width: 60%;
+    margin: 20px;
+    padding: 10px;
+}
+
+.section h1 {
+    text-align: center;
+    font-size: 13;
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.section p {
+    text-align: center;
+}
+
+.section form {
+    justify-content: center;
+    padding: 10px;
+    margin: 20px;
+}
+
+.section form input {
+    width: 100%;
+    padding: 5px;
+    margin-top: 5px;
+}
+
+.section form textarea {
+    width: 100%;
+    padding: 15px;
+    margin-top: 5px;
+}
+
+.button {
+    margin-top: 20px;
+    padding: 10px;
+    text-align: center;
+}
+
+.button input {
+    background-color: #0463fb;
+    color: #eef5ff;
+}
+
+.aside {
+    padding: 20px;
+}
+
+.content1 {
+    display: flex;
+    padding-top: 30px;
+    background-color: #eef5ff;
+    padding: 10px;
+    margin: 20px;
+}
+
+.content1 h1 {
+    padding-left: 20px;
+    background-color: #eef5ff;
+}
+
+.content2 {
+    display: flex;
+    padding-top: 30px;
+    background-color: #eef5ff;
+    padding: 10px;
+    margin: 20px;
+}
+
+.content2 h1 {
+    padding-left: 20px;
+    background-color: #eef5ff;
+}
+
+.map {
+    padding: 30px;
+    margin: 20px;
+}
+
+.map img {
+    width: 80%;
+    height: 40%;
+}
+
+.footer {
+    background-color: #1a2c50;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
